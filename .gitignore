@@ -1,0 +1,6 @@
+*.key
+*.pem
+*.auth
+*.efi
+.env
+secrets/
